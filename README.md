@@ -18,6 +18,7 @@ GroupMatcher is designed to make team formation more organised than assigning st
 - Python
 - CSV file handling
 - Python data structures: lists, dictionaries, and sets
+- Streamlit
 
 ## Data Structure
 
@@ -50,10 +51,11 @@ The reporting module can:
 1. Make sure Python 3 is installed.
 2. Clone or download this repository.
 3. Open the project folder in a terminal.
-4. Run the main Python file:
+4. make sure the necessary libraries like csv and streamlit is installed
+5. Run the main Python file:
 
 ```bash
-python groupmatch.py
+streamlit run groupmatch.py
 ```
 
 > If your main file has a different name, replace `groupmatch.py` with that filename.
